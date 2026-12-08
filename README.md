@@ -18,6 +18,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Srishank-Padam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Srishank-Padam/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srishank-Padam/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/Srishank-Padam/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Srishank-Padam/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -181,6 +182,7 @@
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Srishank-Padam/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Srishank-Padam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/Srishank-Padam/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/Srishank-Padam/Leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Srishank-Padam/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Simulation
