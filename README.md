@@ -154,6 +154,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/Srishank-Padam/Leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
+| [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srishank-Padam/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Srishank-Padam/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Srishank-Padam/Leetcode/tree/master/1201-ugly-number-iii) |
@@ -231,13 +232,31 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/Srishank-Padam/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/Srishank-Padam/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Srishank-Padam/Leetcode/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
