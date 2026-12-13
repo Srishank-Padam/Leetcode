@@ -167,6 +167,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srishank-Padam/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Srishank-Padam/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
 |  |
@@ -180,6 +181,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Srishank-Padam/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Srishank-Padam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2409-count-days-spent-together](https://github.com/Srishank-Padam/Leetcode/tree/master/2409-count-days-spent-together) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3360-stone-removal-game](https://github.com/Srishank-Padam/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Srishank-Padam/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Srishank-Padam/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -213,6 +215,7 @@
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3360-stone-removal-game](https://github.com/Srishank-Padam/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Srishank-Padam/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4020-elevator-requests-i](https://github.com/Srishank-Padam/Leetcode/tree/master/4020-elevator-requests-i) |
@@ -281,4 +284,8 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
+## Recursion
+|  |
+| ------- |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
