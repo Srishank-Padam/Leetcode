@@ -16,6 +16,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0665-non-decreasing-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0665-non-decreasing-array) |
 | [0848-shifting-letters](https://github.com/Srishank-Padam/Leetcode/tree/master/0848-shifting-letters) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Srishank-Padam/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Srishank-Padam/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Srishank-Padam/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -153,6 +154,7 @@
 | [0162-find-peak-element](https://github.com/Srishank-Padam/Leetcode/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Srishank-Padam/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1201-ugly-number-iii](https://github.com/Srishank-Padam/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Srishank-Padam/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -300,4 +302,8 @@
 | [0231-power-of-two](https://github.com/Srishank-Padam/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Srishank-Padam/Leetcode/tree/master/0326-power-of-three) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
