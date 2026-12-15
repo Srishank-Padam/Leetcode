@@ -175,6 +175,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
+| [0191-number-of-1-bits](https://github.com/Srishank-Padam/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Srishank-Padam/Leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Srishank-Padam/Leetcode/tree/master/0342-power-of-four) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srishank-Padam/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -309,4 +310,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Srishank-Padam/Leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
