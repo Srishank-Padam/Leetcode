@@ -24,6 +24,7 @@
 | [1636-sort-array-by-increasing-frequency](https://github.com/Srishank-Padam/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2210-count-hills-and-valleys-in-an-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/Srishank-Padam/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Srishank-Padam/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
