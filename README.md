@@ -169,6 +169,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/Srishank-Padam/Leetcode/tree/master/0231-power-of-two) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srishank-Padam/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Srishank-Padam/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -177,6 +178,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/Srishank-Padam/Leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/Srishank-Padam/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Srishank-Padam/Leetcode/tree/master/0326-power-of-three) |
 | [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srishank-Padam/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -291,6 +293,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Srishank-Padam/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Srishank-Padam/Leetcode/tree/master/0326-power-of-three) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
