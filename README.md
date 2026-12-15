@@ -177,6 +177,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/Srishank-Padam/Leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
+| [0326-power-of-three](https://github.com/Srishank-Padam/Leetcode/tree/master/0326-power-of-three) |
 | [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srishank-Padam/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Srishank-Padam/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -290,5 +291,6 @@
 ## Recursion
 |  |
 | ------- |
+| [0326-power-of-three](https://github.com/Srishank-Padam/Leetcode/tree/master/0326-power-of-three) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 <!---LeetCode Topics End-->
