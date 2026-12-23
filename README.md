@@ -56,6 +56,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Srishank-Padam/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Srishank-Padam/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/Srishank-Padam/Leetcode/tree/master/2540-minimum-common-value) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srishank-Padam/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -77,6 +78,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Srishank-Padam/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Srishank-Padam/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srishank-Padam/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Srishank-Padam/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
