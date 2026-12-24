@@ -200,6 +200,7 @@
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Srishank-Padam/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Srishank-Padam/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Srishank-Padam/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Srishank-Padam/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Srishank-Padam/Leetcode/tree/master/0342-power-of-four) |
 | [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
@@ -331,4 +332,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Srishank-Padam/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Srishank-Padam/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
