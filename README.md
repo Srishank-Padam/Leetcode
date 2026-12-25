@@ -9,6 +9,7 @@
 | [0049-group-anagrams](https://github.com/Srishank-Padam/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Srishank-Padam/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Srishank-Padam/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0118-pascals-triangle](https://github.com/Srishank-Padam/Leetcode/tree/master/0118-pascals-triangle) |
 | [0162-find-peak-element](https://github.com/Srishank-Padam/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Srishank-Padam/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Srishank-Padam/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -115,6 +116,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Srishank-Padam/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0118-pascals-triangle](https://github.com/Srishank-Padam/Leetcode/tree/master/0118-pascals-triangle) |
 | [0678-valid-parenthesis-string](https://github.com/Srishank-Padam/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Srishank-Padam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srishank-Padam/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
