@@ -22,9 +22,6 @@ class Solution:
             i -= 1
             j -= 1
         
-        if carry:
-            res.append(carry)
-        
         return res[::-1]
         
 
