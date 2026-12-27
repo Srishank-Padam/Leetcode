@@ -19,6 +19,7 @@
 | [0665-non-decreasing-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0665-non-decreasing-array) |
 | [0848-shifting-letters](https://github.com/Srishank-Padam/Leetcode/tree/master/0848-shifting-letters) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Srishank-Padam/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0989-add-to-array-form-of-integer](https://github.com/Srishank-Padam/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Srishank-Padam/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Srishank-Padam/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Srishank-Padam/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -213,6 +214,7 @@
 | [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srishank-Padam/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Srishank-Padam/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0989-add-to-array-form-of-integer](https://github.com/Srishank-Padam/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1201-ugly-number-iii](https://github.com/Srishank-Padam/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Srishank-Padam/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Srishank-Padam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
