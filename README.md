@@ -77,6 +77,7 @@
 | [0049-group-anagrams](https://github.com/Srishank-Padam/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
 | [0242-valid-anagram](https://github.com/Srishank-Padam/Leetcode/tree/master/0242-valid-anagram) |
+| [0415-add-strings](https://github.com/Srishank-Padam/Leetcode/tree/master/0415-add-strings) |
 | [0678-valid-parenthesis-string](https://github.com/Srishank-Padam/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0848-shifting-letters](https://github.com/Srishank-Padam/Leetcode/tree/master/0848-shifting-letters) |
 | [0925-long-pressed-name](https://github.com/Srishank-Padam/Leetcode/tree/master/0925-long-pressed-name) |
@@ -214,6 +215,7 @@
 | [0326-power-of-three](https://github.com/Srishank-Padam/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Srishank-Padam/Leetcode/tree/master/0342-power-of-four) |
 | [0365-water-and-jug-problem](https://github.com/Srishank-Padam/Leetcode/tree/master/0365-water-and-jug-problem) |
+| [0415-add-strings](https://github.com/Srishank-Padam/Leetcode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Srishank-Padam/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Srishank-Padam/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0989-add-to-array-form-of-integer](https://github.com/Srishank-Padam/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
@@ -254,6 +256,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Srishank-Padam/Leetcode/tree/master/0067-add-binary) |
+| [0415-add-strings](https://github.com/Srishank-Padam/Leetcode/tree/master/0415-add-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Srishank-Padam/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Srishank-Padam/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/Srishank-Padam/Leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
