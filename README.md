@@ -361,4 +361,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Srishank-Padam/Leetcode/tree/master/0319-bulb-switcher) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Srishank-Padam/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
