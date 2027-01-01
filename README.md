@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Srishank-Padam/Leetcode/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/Srishank-Padam/Leetcode/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Srishank-Padam/Leetcode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/Srishank-Padam/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Srishank-Padam/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Srishank-Padam/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/Srishank-Padam/Leetcode/tree/master/0118-pascals-triangle) |
@@ -131,6 +132,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Srishank-Padam/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/Srishank-Padam/Leetcode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Srishank-Padam/Leetcode/tree/master/0118-pascals-triangle) |
 | [0678-valid-parenthesis-string](https://github.com/Srishank-Padam/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Srishank-Padam/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -353,6 +355,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Srishank-Padam/Leetcode/tree/master/0053-maximum-subarray) |
 | [0191-number-of-1-bits](https://github.com/Srishank-Padam/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Counting
 |  |
